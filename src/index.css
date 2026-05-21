@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 75 7% 95%;
+    --foreground: 120 7% 16%;
+    --card: 0 0% 100%;
+    --card-foreground: 120 7% 16%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 120 7% 16%;
+    --primary: 120 18% 42%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 120 18% 93%;
+    --secondary-foreground: 120 18% 29%;
+    --muted: 120 10% 94%;
+    --muted-foreground: 120 7% 50%;
+    --accent: 120 18% 55%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 30% 63%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 120 10% 86%;
+    --input: 120 10% 86%;
+    --ring: 120 18% 55%;
+    --radius: 0.5rem;
+    --chart-1: 120 18% 42%;
+    --chart-2: 120 24% 63%;
+    --chart-3: 120 20% 71%;
+    --chart-4: 120 18% 80%;
+    --chart-5: 120 18% 90%;
+    --sidebar: 130 13% 20%;
+    --sidebar-foreground: 120 12% 91%;
+    --sidebar-primary: 120 18% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 130 14% 27%;
+    --sidebar-accent-foreground: 120 12% 91%;
+    --sidebar-border: 130 14% 27%;
+    --sidebar-ring: 120 18% 55%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-[#F5F4F0] text-[#2A302A];
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #C4D4C4;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #7A9E7A;
+  }
+}
